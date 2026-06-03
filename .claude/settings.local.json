@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npm ping *)",
+      "Read(//opt/homebrew/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Users/aaryanpatel/.nvm/versions/**)",
+      "Read(//Users/aaryanpatel/.volta/bin/**)",
+      "Read(//Users/aaryanpatel/.asdf/installs/**)",
+      "Bash(brew --version)",
+      "Bash(pkill -f \"http.server 8000\")",
+      "Bash(mkdir -p \"/Users/aaryanpatel/Desktop/Project X/.claude\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(bash build.sh)",
+      "Bash(cp index.html /tmp/verra-demo/index.html)",
+      "Read(//private/tmp/verra-demo/**)"
+    ]
+  }
+}

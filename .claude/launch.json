@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "verra-demo",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["/tmp/verra-demo/_serve.py"],
+      "port": 8000
+    }
+  ]
+}
